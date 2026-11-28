@@ -24,7 +24,7 @@ try {
     $mail->SMTPAuth = true;                                                    //Enable SMTP authentication
     $mail->Username = 'script_test@prueba-pagos.castelancarpinteyro.club';                     //SMTP username
     $mail->Password = 'scriptus_test';                               //SMTP password
-    $mail->From = "script_test@prueba_pagos.castelancarpinteyro.club";
+    $mail->From = "script_test@prueba-pagos.castelancarpinteyro.club";
     $mail->FromName = "Prueba Pagos";
     $mail->CharSet = "UTF-8";
 
@@ -33,7 +33,7 @@ try {
     $mail->setFrom('script_test@prueba-pagos.castelancarpinteyro.club', 'Tienda');
     $mail->addAddress('dantecc10@gmail.com', 'Dante');     //Add a recipient
     $mail->addAddress('jeremy.hdez9@gmail.com', 'Jeremías');     //Add a recipient
-    $mail->addReplyTo('script_test@prueba-pagos.castelancarpinteyro.club', 'Tienda');
+    $mail->addReplyTo('dante@castelancarpinteyro.com', 'Dante CC.com');
 
     /*
     $mail->addReplyTo('info@example.com', 'Information');
